@@ -1,0 +1,8 @@
+{
+  "checkpoint": 1,
+  "status": "awaiting_sme_review",
+  "agent_version": "v0 (unchanged)",
+  "baseline_id": "aiengg-tutor-v0-2026-11-22",
+  "golden_set": "artifacts/golden-set/manifest.json",
+  "updated_at": "2026-12-06"
+}

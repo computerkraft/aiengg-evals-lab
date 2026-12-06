@@ -1,0 +1,45 @@
+{
+  "scope": "tutor_only",
+  "route": "ai_tutor",
+  "checkpoint": 1,
+  "status": "PARTIALLY_SME_REVIEWED",
+  "created_at": "2026-12-06",
+  "intake": "artifacts/golden-set-intake.json",
+  "seed_rows": 20,
+  "sme_approved_rows": 3,
+  "families": 18,
+  "splits": {
+    "calibration": 14,
+    "validation": 6,
+    "rule": "whole families assigned before split; no family spans splits"
+  },
+  "selection": "curated (not random): the 20 bundled draft seeds were re-verified and all kept. Checks: wording and timestamp identical to corpus record, inside 2024-11-22..2026-11-22, author not AI, query kind, no duplicates, recency weight recomputed",
+  "recency": {
+    "as_of": "2026-11-22",
+    "half_life_days": 180,
+    "formula": "2^(-age_days/180)"
+  },
+  "sources": {
+    "count": 18,
+    "rechecked_at": "2026-12-06",
+    "all_opened": true
+  },
+  "known_gaps": [
+    "code_reasoning, worked_example and diagram_interpretation have 1 case each",
+    "6 cases depend on unseen lecture context; SME should add clarification to their expected answers",
+    "no seeds before 2026-01; older half of the window unrepresented (recency priority)"
+  ],
+  "expected_responses": "assistant drafts; NOT SME labels",
+  "hashes": {
+    "golden-set.draft.csv": "afccb0ec4aec5c1245b7923b7735a6a719b8f37c21c3a32b543d272cc68993b5",
+    "golden-set.draft.json": "cfac1fe1d00b317649943e99a2aeff58c61bf5ac106c20dfd63ae43e1f39af18",
+    "source-register.json": "ad84640e6648a9b15ac843841cb177dfa4022dbd8f202840c43864a8a552bf82",
+    "corpus ai-tutor.json": "8a7d2ceeadcb2d3496f8263d635505a4857bdd171c35f59782a3862b2ef8a955"
+  },
+  "sme_pending_rows": 17,
+  "approved_case_ids": [
+    "T07",
+    "T09",
+    "T17"
+  ]
+}

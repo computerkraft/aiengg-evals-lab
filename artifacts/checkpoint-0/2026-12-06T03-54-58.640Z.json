@@ -1,0 +1,77 @@
+{
+  "query": "How does a query become a search vector?",
+  "route": "ai_tutor",
+  "answer": "A query becomes a **search vector** when an encoder model turns its text into a list of numbers that represents its meaning.\n\nFor example:\n\n1. **Prepare the query:** `\"How do I reset my password?\"`\n2. **Tokenize it:** Convert the text into token IDs the model understands.\n3. **Encode it:** Pass those IDs through a trained text encoder, which produces a vector such as `[0.12, -0.34, 0.81, ...]`.\n4. **Search:** Compare that vector with document vectors already stored in an index. The system returns nearby vectors, often using cosine similarity or another compatible measure.\n\nThe query and documents need to be encoded in **compatible vector spaces** for their similarity scores to be meaningful. A nearby result is a likely semantic match, not proof that it answers the query. citeS03\n\nThe vector’s dimensions and features come from the encoder; a vector store indexes and retrieves vectors, but doesn’t decide what the encoder has learned. citeS06",
+  "retrieved_context": [
+    {
+      "id": "S03",
+      "title": "Semantic search",
+      "url": "https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html",
+      "text": "Semantic search embeds documents and queries into a compatible vector space and retrieves nearby document vectors. The query/document encoders and similarity measure must be compatible. Similarity is not proof that a passage answers the question.",
+      "source_type": "official_documentation",
+      "citation_allowed": true,
+      "visibility": "public",
+      "source_checked_at": "2026-11-22",
+      "access_check": "opened_public_resource",
+      "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+      "source_publication_date": null
+    },
+    {
+      "id": "S06",
+      "title": "BERT model configuration",
+      "url": "https://huggingface.co/docs/transformers/main/en/model_doc/bert",
+      "text": "BERT exposes hidden_size as a model configuration dimension. Token IDs are mapped through model embeddings; hidden states are vectors. A vector store stores/indexes these outputs; it does not choose what semantic features an already-trained encoder learns.",
+      "source_type": "official_documentation",
+      "citation_allowed": true,
+      "visibility": "public",
+      "source_checked_at": "2026-11-22",
+      "access_check": "opened_public_resource",
+      "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+      "source_publication_date": null
+    },
+    {
+      "id": "S17",
+      "title": "Amazon S3 object storage",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+      "text": "S3 stores objects in buckets and exposes object retrieval APIs. An image-search feature also needs searchable representations and an index; choosing object storage for image bytes does not itself implement semantic image similarity search.",
+      "source_type": "official_documentation",
+      "citation_allowed": true,
+      "visibility": "public",
+      "source_checked_at": "2026-11-22",
+      "access_check": "opened_public_resource",
+      "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+      "source_publication_date": null
+    }
+  ],
+  "citations": [],
+  "tool_results": [],
+  "claims": [],
+  "faithfulness_status": "claim_extraction_required",
+  "storyflow_applicable": false,
+  "image_artifact": null,
+  "ttft_ms": null,
+  "total_latency_ms": 2101,
+  "cost_usd": null,
+  "usage": {
+    "input_tokens": 491,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 229,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 720
+  },
+  "model": "gpt-6-luna",
+  "agent_version": "v0",
+  "run_id": "890b7c60-a69d-493d-9143-7ee0af8cbba9",
+  "run_started_at": "2026-12-06T03:54:56.509Z",
+  "prompt_hash": "6b0fe04f63c61e16b3d79f7e2c59a5f50467249d0f0616da6085039563f95fc9",
+  "source_snapshot_hash": "65daffa2dcb495b9d56ebf0a01055a8d4de98c5d359160e9a0723aaf77ae387c"
+}

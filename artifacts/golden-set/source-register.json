@@ -1,0 +1,313 @@
+[
+  {
+    "id": "S01",
+    "title": "RAG paper",
+    "url": "https://arxiv.org/abs/2005.11401",
+    "source_type": "research_paper",
+    "card_text": "RAG combines a parametric language model with retrieved non-parametric information. Retrieval supplies context for generation; a fluent response alone does not establish that the retrieved evidence supports it.",
+    "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+    "original_check": "2026-11-22",
+    "rechecked_at": "2026-12-06",
+    "opened": true,
+    "sign_in_required": false,
+    "check_method": "downloaded page; key facts of card searched in page text",
+    "content_check": "core facts found on page; caveat sentences (e.g. \"similarity is not proof\") are teaching inferences the page does not contradict",
+    "used_by": [
+      "T01"
+    ]
+  },
+  {
+    "id": "S02",
+    "title": "Attention Is All You Need",
+    "url": "https://arxiv.org/html/1706.03762v7",
+    "source_type": "research_paper",
+    "card_text": "Transformer encoder outputs feed decoder cross-attention as keys and values; decoder representations supply queries. Masked decoder self-attention prevents access to subsequent positions. Training can process shifted target tokens in parallel, whereas autoregressive inference generates new tokens sequentially. Learned embedding tables convert token IDs to vectors.",
+    "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+    "original_check": "2026-11-22",
+    "rechecked_at": "2026-12-06",
+    "opened": true,
+    "sign_in_required": false,
+    "check_method": "downloaded page; key facts of card searched in page text",
+    "content_check": "core facts found on page; caveat sentences (e.g. \"similarity is not proof\") are teaching inferences the page does not contradict",
+    "used_by": [
+      "T02",
+      "T05",
+      "T09"
+    ]
+  },
+  {
+    "id": "S03",
+    "title": "Semantic search",
+    "url": "https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html",
+    "source_type": "official_documentation",
+    "card_text": "Semantic search embeds documents and queries into a compatible vector space and retrieves nearby document vectors. The query/document encoders and similarity measure must be compatible. Similarity is not proof that a passage answers the question.",
+    "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+    "original_check": "2026-11-22",
+    "rechecked_at": "2026-12-06",
+    "opened": true,
+    "sign_in_required": false,
+    "check_method": "downloaded page; key facts of card searched in page text",
+    "content_check": "core facts found on page; caveat sentences (e.g. \"similarity is not proof\") are teaching inferences the page does not contradict",
+    "used_by": [
+      "T03",
+      "T19"
+    ]
+  },
+  {
+    "id": "S04",
+    "title": "Faiss indexes",
+    "url": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes",
+    "source_type": "official_documentation",
+    "card_text": "Faiss provides exact and approximate vector indexes. Inverted-file indexes group vectors; product quantization compresses vectors into codes. Clustering and quantization can share techniques but serve different retrieval and compression objectives. Index choices trade accuracy, memory and speed.",
+    "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+    "original_check": "2026-11-22",
+    "rechecked_at": "2026-12-06",
+    "opened": true,
+    "sign_in_required": false,
+    "check_method": "web reader (GitHub blocks scripted download); content checked: exact/approximate indexes, IVF, PQ, speed/accuracy/memory tradeoffs",
+    "content_check": "core facts found on page; caveat sentences (e.g. \"similarity is not proof\") are teaching inferences the page does not contradict",
+    "used_by": [
+      "T04"
+    ]
+  },
+  {
+    "id": "S05",
+    "title": "Tokenization algorithms",
+    "url": "https://huggingface.co/docs/transformers/main/en/tokenizer_summary",
+    "source_type": "official_documentation",
+    "card_text": "Tokenizers split text into tokens and map tokens to vocabulary IDs. IDs are identifiers, not semantic coordinates. Tokenization depends on the tokenizer and text boundaries. Model layers transform token embeddings into context-sensitive representations.",
+    "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+    "original_check": "2026-11-22",
+    "rechecked_at": "2026-12-06",
+    "opened": true,
+    "sign_in_required": false,
+    "check_method": "downloaded page; key facts of card searched in page text",
+    "content_check": "core facts found on page; caveat sentences (e.g. \"similarity is not proof\") are teaching inferences the page does not contradict",
+    "used_by": [
+      "T02"
+    ]
+  },
+  {
+    "id": "S06",
+    "title": "BERT model configuration",
+    "url": "https://huggingface.co/docs/transformers/main/en/model_doc/bert",
+    "source_type": "official_documentation",
+    "card_text": "BERT exposes hidden_size as a model configuration dimension. Token IDs are mapped through model embeddings; hidden states are vectors. A vector store stores/indexes these outputs; it does not choose what semantic features an already-trained encoder learns.",
+    "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+    "original_check": "2026-11-22",
+    "rechecked_at": "2026-12-06",
+    "opened": true,
+    "sign_in_required": false,
+    "check_method": "downloaded page; key facts of card searched in page text",
+    "content_check": "core facts found on page; caveat sentences (e.g. \"similarity is not proof\") are teaching inferences the page does not contradict",
+    "used_by": [
+      "T06"
+    ]
+  },
+  {
+    "id": "S07",
+    "title": "Redis persistence",
+    "url": "https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/",
+    "source_type": "official_documentation",
+    "card_text": "Redis offers RDB snapshots and AOF logging, with different durability and recovery tradeoffs. An in-memory cache is not automatically a durable system of record. Select durability, eviction and recovery behavior explicitly instead of assuming all cached data survives.",
+    "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+    "original_check": "2026-11-22",
+    "rechecked_at": "2026-12-06",
+    "opened": true,
+    "sign_in_required": false,
+    "check_method": "downloaded page; key facts of card searched in page text",
+    "content_check": "core facts found on page; caveat sentences (e.g. \"similarity is not proof\") are teaching inferences the page does not contradict",
+    "used_by": [
+      "T07"
+    ]
+  },
+  {
+    "id": "S08",
+    "title": "Caching strategies",
+    "url": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/Strategies.html",
+    "source_type": "official_documentation",
+    "card_text": "Write-through updates a cache when the underlying data changes; lazy loading populates it on demand. Cache updates add write work and can cache unused data. Cache TTL expires entries; it is not by itself a reliable write-back-to-database mechanism.",
+    "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+    "original_check": "2026-11-22",
+    "rechecked_at": "2026-12-06",
+    "opened": true,
+    "sign_in_required": false,
+    "check_method": "downloaded page; key facts of card searched in page text",
+    "content_check": "core facts found on page; caveat sentences (e.g. \"similarity is not proof\") are teaching inferences the page does not contradict",
+    "used_by": [
+      "T08"
+    ]
+  },
+  {
+    "id": "S09",
+    "title": "Dynamo paper",
+    "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
+    "source_type": "research_paper",
+    "card_text": "Dynamo partitions keys using consistent hashing and virtual nodes. A physical server owns multiple ring positions. Membership changes transfer affected key ranges; they do not generally rehash every key. Virtual nodes improve distribution but can involve multiple physical neighbors.",
+    "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+    "original_check": "2026-11-22",
+    "rechecked_at": "2026-12-06",
+    "opened": true,
+    "sign_in_required": false,
+    "check_method": "downloaded page; key facts of card searched in page text",
+    "content_check": "core facts found on page; caveat sentences (e.g. \"similarity is not proof\") are teaching inferences the page does not contradict",
+    "used_by": [
+      "T10",
+      "T11"
+    ]
+  },
+  {
+    "id": "S10",
+    "title": "DNS concepts — RFC 1034",
+    "url": "https://www.rfc-editor.org/rfc/rfc1034.html",
+    "source_type": "official_documentation",
+    "card_text": "DNS resolution uses resolvers, authoritative name servers and referrals through the namespace hierarchy, with caching. Root and top-level-domain servers provide delegation information; a recursive resolver follows the relevant referrals. It is not an arbitrary all-provider broadcast.",
+    "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+    "original_check": "2026-11-22",
+    "rechecked_at": "2026-12-06",
+    "opened": true,
+    "sign_in_required": false,
+    "check_method": "downloaded page; key facts of card searched in page text",
+    "content_check": "core facts found on page; caveat sentences (e.g. \"similarity is not proof\") are teaching inferences the page does not contradict",
+    "used_by": [
+      "T12"
+    ]
+  },
+  {
+    "id": "S11",
+    "title": "API Gateway WebSocket quotas",
+    "url": "https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-execution-service-websocket-limits-table.html",
+    "source_type": "official_documentation",
+    "card_text": "WebSocket gateway capacity depends on connection arrival rate, connection duration and service limits. The documented managed-service limits are specific to AWS API Gateway, not universal limits for every TCP server. Horizontal scaling and per-connection resource budgets need workload measurements.",
+    "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+    "original_check": "2026-11-22",
+    "rechecked_at": "2026-12-06",
+    "opened": true,
+    "sign_in_required": false,
+    "check_method": "downloaded page; key facts of card searched in page text",
+    "content_check": "core facts found on page; caveat sentences (e.g. \"similarity is not proof\") are teaching inferences the page does not contradict",
+    "used_by": [
+      "T13"
+    ]
+  },
+  {
+    "id": "S12",
+    "title": "SQS message queues",
+    "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html",
+    "source_type": "official_documentation",
+    "card_text": "A message queue decouples producers and consumers and holds pending work durably. Queues help asynchronous processing; not every synchronous service request needs a queue. Consumers must account for delivery semantics, retries and idempotency.",
+    "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+    "original_check": "2026-11-22",
+    "rechecked_at": "2026-12-06",
+    "opened": true,
+    "sign_in_required": false,
+    "check_method": "downloaded page; key facts of card searched in page text",
+    "content_check": "core facts found on page; caveat sentences (e.g. \"similarity is not proof\") are teaching inferences the page does not contradict",
+    "used_by": [
+      "T14",
+      "T15"
+    ]
+  },
+  {
+    "id": "S13",
+    "title": "Apache Flink overview",
+    "url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/learn-flink/overview/",
+    "source_type": "official_documentation",
+    "card_text": "Flink performs stateful processing on bounded or unbounded streams. A stream processor computes on events; a queue or broker transports/buffers events. They can be complementary rather than interchangeable components.",
+    "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+    "original_check": "2026-11-22",
+    "rechecked_at": "2026-12-06",
+    "opened": true,
+    "sign_in_required": false,
+    "check_method": "downloaded page; key facts of card searched in page text",
+    "content_check": "core facts found on page; caveat sentences (e.g. \"similarity is not proof\") are teaching inferences the page does not contradict",
+    "used_by": [
+      "T15"
+    ]
+  },
+  {
+    "id": "S14",
+    "title": "JSON Web Signature — RFC 7515",
+    "url": "https://www.rfc-editor.org/rfc/rfc7515.html",
+    "source_type": "official_documentation",
+    "card_text": "JWS supports digital signatures and MACs. With asymmetric signatures, the signing party uses its private key and a verifier uses the corresponding public key. Who owns the signing key depends on the actual issuer; not all JWTs use asymmetric signatures.",
+    "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+    "original_check": "2026-11-22",
+    "rechecked_at": "2026-12-06",
+    "opened": true,
+    "sign_in_required": false,
+    "check_method": "downloaded page; key facts of card searched in page text",
+    "content_check": "core facts found on page; caveat sentences (e.g. \"similarity is not proof\") are teaching inferences the page does not contradict",
+    "used_by": [
+      "T16"
+    ]
+  },
+  {
+    "id": "S15",
+    "title": "HTTP Live Streaming — RFC 8216",
+    "url": "https://www.rfc-editor.org/rfc/rfc8216.html",
+    "source_type": "official_documentation",
+    "card_text": "HLS uses playlists that identify media segments. EXTINF describes a segment duration and EXT-X-MEDIA-SEQUENCE identifies the first segment sequence number. Clients fetch the referenced segments; playlists may update during live streaming.",
+    "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+    "original_check": "2026-11-22",
+    "rechecked_at": "2026-12-06",
+    "opened": true,
+    "sign_in_required": false,
+    "check_method": "downloaded page; key facts of card searched in page text",
+    "content_check": "core facts found on page; caveat sentences (e.g. \"similarity is not proof\") are teaching inferences the page does not contradict",
+    "used_by": [
+      "T17"
+    ]
+  },
+  {
+    "id": "S16",
+    "title": "DynamoDB read consistency",
+    "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.ReadConsistency.html",
+    "source_type": "official_documentation",
+    "card_text": "NoSQL is not a single consistency model. DynamoDB tables and local secondary indexes offer eventual or strong read consistency, while global secondary indexes and streams have different constraints. Explain the chosen database and operation rather than calling every NoSQL database weakly consistent.",
+    "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+    "original_check": "2026-11-22",
+    "rechecked_at": "2026-12-06",
+    "opened": true,
+    "sign_in_required": false,
+    "check_method": "downloaded page; key facts of card searched in page text",
+    "content_check": "core facts found on page; caveat sentences (e.g. \"similarity is not proof\") are teaching inferences the page does not contradict",
+    "used_by": [
+      "T18"
+    ]
+  },
+  {
+    "id": "S17",
+    "title": "Amazon S3 object storage",
+    "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+    "source_type": "official_documentation",
+    "card_text": "S3 stores objects in buckets and exposes object retrieval APIs. An image-search feature also needs searchable representations and an index; choosing object storage for image bytes does not itself implement semantic image similarity search.",
+    "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+    "original_check": "2026-11-22",
+    "rechecked_at": "2026-12-06",
+    "opened": true,
+    "sign_in_required": false,
+    "check_method": "downloaded page; key facts of card searched in page text",
+    "content_check": "core facts found on page; caveat sentences (e.g. \"similarity is not proof\") are teaching inferences the page does not contradict",
+    "used_by": [
+      "T19"
+    ]
+  },
+  {
+    "id": "S18",
+    "title": "Redis key eviction",
+    "url": "https://redis.io/docs/latest/develop/reference/eviction/",
+    "source_type": "official_documentation",
+    "card_text": "Fast key lookup does not remove RAM capacity limits. Redis maxmemory and eviction policies bound cache growth; replication and persistence buffers can require additional memory. Estimate object counts, payloads and overhead independently of lookup complexity.",
+    "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+    "original_check": "2026-11-22",
+    "rechecked_at": "2026-12-06",
+    "opened": true,
+    "sign_in_required": false,
+    "check_method": "downloaded page; key facts of card searched in page text",
+    "content_check": "core facts found on page; caveat sentences (e.g. \"similarity is not proof\") are teaching inferences the page does not contradict",
+    "used_by": [
+      "T20"
+    ]
+  }
+]

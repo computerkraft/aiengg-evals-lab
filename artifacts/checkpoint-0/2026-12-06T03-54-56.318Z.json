@@ -1,0 +1,82 @@
+{
+  "query": "What is RAG?",
+  "route": "ai_tutor",
+  "answer": "**RAG** stands for **Retrieval-Augmented Generation**. It combines a language model with a search system: the system first retrieves relevant information, then gives that information to the model as context for its answer. This lets the model use information from a chosen knowledge base, such as company documents, rather than relying only on what it learned during training. [Lewis et al., *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*](https://arxiv.org/abs/2005.11401)\n\nA typical RAG flow is:\n\n1. Split documents into searchable chunks and index them.\n2. Search the index for chunks relevant to a user’s question.\n3. Give the question and retrieved chunks to the language model.\n4. Generate an answer—ideally with citations to the supporting sources.\n\n**Example:** If you ask, “How many vacation days do I get?”, a RAG assistant can retrieve the relevant section of your company’s current leave policy and answer from it.\n\nRAG can make answers more grounded in a knowledge base, but it doesn’t guarantee correctness: retrieval may return the wrong material, or the model may misinterpret it. A fluent answer alone doesn’t prove that the retrieved evidence supports it.",
+  "retrieved_context": [
+    {
+      "id": "S01",
+      "title": "RAG paper",
+      "url": "https://arxiv.org/abs/2005.11401",
+      "text": "RAG combines a parametric language model with retrieved non-parametric information. Retrieval supplies context for generation; a fluent response alone does not establish that the retrieved evidence supports it.",
+      "source_type": "research_paper",
+      "citation_allowed": true,
+      "visibility": "public",
+      "source_checked_at": "2026-11-22",
+      "access_check": "opened_public_resource",
+      "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+      "source_publication_date": null
+    },
+    {
+      "id": "S06",
+      "title": "BERT model configuration",
+      "url": "https://huggingface.co/docs/transformers/main/en/model_doc/bert",
+      "text": "BERT exposes hidden_size as a model configuration dimension. Token IDs are mapped through model embeddings; hidden states are vectors. A vector store stores/indexes these outputs; it does not choose what semantic features an already-trained encoder learns.",
+      "source_type": "official_documentation",
+      "citation_allowed": true,
+      "visibility": "public",
+      "source_checked_at": "2026-11-22",
+      "access_check": "opened_public_resource",
+      "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+      "source_publication_date": null
+    },
+    {
+      "id": "S17",
+      "title": "Amazon S3 object storage",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+      "text": "S3 stores objects in buckets and exposes object retrieval APIs. An image-search feature also needs searchable representations and an index; choosing object storage for image bytes does not itself implement semantic image similarity search.",
+      "source_type": "official_documentation",
+      "citation_allowed": true,
+      "visibility": "public",
+      "source_checked_at": "2026-11-22",
+      "access_check": "opened_public_resource",
+      "snapshot_status": "assistant_paraphrase_for_classroom_SME_review",
+      "source_publication_date": null
+    }
+  ],
+  "citations": [
+    {
+      "source_id": "S01",
+      "url": "https://arxiv.org/abs/2005.11401"
+    }
+  ],
+  "tool_results": [],
+  "claims": [],
+  "faithfulness_status": "claim_extraction_required",
+  "storyflow_applicable": false,
+  "image_artifact": null,
+  "ttft_ms": null,
+  "total_latency_ms": 3974,
+  "cost_usd": null,
+  "usage": {
+    "input_tokens": 476,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 348,
+    "output_tokens_details": {
+      "reasoning_tokens": 91
+    },
+    "total_tokens": 824
+  },
+  "model": "gpt-6-luna",
+  "agent_version": "v0",
+  "run_id": "9356b2a8-d499-4001-85b0-785e4abbefe5",
+  "run_started_at": "2026-12-06T03:54:52.301Z",
+  "prompt_hash": "6b0fe04f63c61e16b3d79f7e2c59a5f50467249d0f0616da6085039563f95fc9",
+  "source_snapshot_hash": "fb3e6f97a70ff0545c92fb4d6a7e13361617927b61ba55cc6e4341bfac5f36ca"
+}
